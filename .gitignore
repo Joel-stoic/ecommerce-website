@@ -1,0 +1,9 @@
+# Ignore node_modules
+node_modules/
+
+# Ignore environment files
+.env
+
+# Optional: logs or OS-specific files
+*.log
+.DS_Store
